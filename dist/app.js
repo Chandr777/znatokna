@@ -1,10 +1,13 @@
 'use strict';
 const solutions = {
- windows: {name:'Окна и двери',image:'slide3.jpg',alt:'Алюминиевые окна с тёмными рамами и видом на город',badge:'Для жилых и коммерческих объектов',title:'Окна и двери под задачи вашего объекта.',description:'Тёплые и холодные системы Alumark, а также профильные системы VEKA Euroline, Softline и Softline 82. Подберём решение с учётом назначения помещения и условий эксплуатации.',tags:['Alumark S-70 · тёплая серия','Alumark S-50 · холодная серия','VEKA Euroline','VEKA Softline','VEKA Softline 82'],profiles:[['Alumark S-70','Тёплые окна и двери'],['Alumark S-50','Холодные окна и двери'],['VEKA Euroline','3 камеры · монтажная ширина 58 мм'],['VEKA Softline','5 камер · монтажная ширина 70 мм'],['VEKA Softline 82','7 / 6 камер · монтажная ширина 82 мм']]},
- panorama: {name:'Раздвижные панорамные двери',image:'slide1.jpg',alt:'Панорамное остекление в светлом интерьере',badge:'Для домов, ресторанов и коммерческих объектов',title:'Панорамные двери. Пространство без лишних границ.',description:'Раздвижные панорамные двери KRAUSS KRLS-64. Проектируем конфигурацию под размеры проёма и сценарии использования, выполняем установку.',tags:['KRAUSS KRLS-64'],profiles:[['KRAUSS KRLS-64','Подъёмно-сдвижная система']]},
- facade: {name:'Фасадные витражи',image:'slide3.jpg',alt:'Пример масштабного алюминиевого остекления',badge:'Для частной и коммерческой архитектуры',title:'Фасад, открытый свету.',description:'Фасадные витражи на системе Alumark F-50. Разрабатываем решение с учётом архитектуры и назначения здания, проектируем и устанавливаем светопрозрачные конструкции.',tags:['Alumark F-50','Фасадное остекление'],profiles:[['Alumark F-50','Система фасадных витражей']]},
- garden: {name:'Зимние сады',image:'slide2.jpg',alt:'Зимний сад рядом с каменным домом',badge:'Светопрозрачные конструкции для зимнего сада',title:'Ближе к природе в любое время года.',description:'Проектируем и устанавливаем сами светопрозрачные конструкции зимних садов. Подбираем решение под архитектуру объекта и назначение пространства. Строительные и отделочные работы не входят в наши услуги.',tags:['Проектирование','Установка конструкций'],profiles:[['Индивидуальный проект','Систему и комплектацию подбираем под объект']]}
+ pvc: {name:'Окна и двери ПВХ',image:'portfolio/olimp-pvc-1.jpg',alt:'Пластиковые окна на жилом объекте',badge:'ПВХ · окна и двери',title:'ПВХ-системы VEKA.',description:'ПВХ-системы VEKA для окон и дверей. Основные параметры и изображение профиля производителя показаны ниже.',tags:['VEKA Euroline','VEKA Softline','VEKA Softline 82'],profiles:[['veka-euroline','VEKA Euroline','3 камеры · 58 мм','veka-euroline-official.png'],['veka-softline','VEKA Softline','5 камер · 70 мм','veka-softline-official.png'],['veka-softline82','VEKA Softline 82','7 / 6 камер · 82 мм','veka-softline82-official.png']]},
+ aluminum: {name:'Алюминиевые окна',image:'slide3.jpg',alt:'Алюминиевые окна с тёмными рамами и видом на город',badge:'Алюминий · оконные системы',title:'Алюминиевые окна Alumark.',description:'Тёплая система S70 и холодная S50. Ниже показаны сечения и основные параметры выбранной системы.',tags:['Alumark S70 · тёплая','Alumark S50 · холодная'],profiles:[['s70','Alumark S70','Тёплая система · 70 мм','alumark-s70-profile.png'],['s50','Alumark S50','Холодная система · без терморазрыва','alumark-s50-profile.png']]},
+ sliding: {name:'Раздвижные алюминиевые двери',image:'slide1.jpg',alt:'Панорамные раздвижные двери в светлом интерьере',badge:'Алюминий · раздвижные двери',title:'Панорамные раздвижные двери.',description:'Подъёмно-сдвижная система KRAUSS KRLS-64 для крупных проёмов. Нажмите карточку системы, чтобы увидеть её изображение и характеристики.',tags:['KRAUSS KRLS-64'],profiles:[['krls64','KRAUSS KRLS-64','Подъёмно-сдвижная система','krauss-krls64-profile.jpg']]},
+ facade: {name:'Фасадные витражи',image:'portfolio/commercial-facade-1.jpg',alt:'Фасадное остекление коммерческого здания',badge:'Алюминий · фасадные конструкции',title:'Фасадные витражи Alumark F50.',description:'Стоечно-ригельная система для светопрозрачных фасадов. Конфигурация и технические параметры определяются проектом.',tags:['Alumark F50','Параметры — по проекту'],profiles:[['f50','Alumark F50','Фасадная система','portfolio/commercial-facade-1.jpg']]},
+ garden: {name:'Зимние сады',image:'portfolio/winter-garden-1.jpg',alt:'Зимний сад с панорамным остеклением',badge:'Проектирование и монтаж',title:'Зимние сады.',description:'Конфигурацию светопрозрачных конструкций подбираем под архитектуру и задачи объекта. Строительные и отделочные работы не входят в услугу.',tags:['Индивидуальная конфигурация'],profiles:[['garden','Индивидуальный проект','Подбор системы под объект','portfolio/winter-garden-1.jpg']]},
+ wood: {name:'Деревянные окна',image:'wooden-profile-placeholder.webp',alt:'Сечение деревянного оконного профиля со стеклопакетом',badge:'Раздел готовится',title:'Деревянные окна — система подбирается.',description:'Модели пока не выбраны. В качестве направлений рассматриваем сосну, лиственницу и дуб; производитель и характеристики будут добавлены после подбора.',tags:['Сосна','Лиственница','Дуб'],profiles:[['wood','Система уточняется','Модель и производитель ещё не выбраны','wooden-profile-placeholder.webp']]}
 };
+const profileImage = Object.fromEntries(Object.values(solutions).flatMap(item => item.profiles.map(([key,, , image]) => [key,image])));
 const $ = (selector) => document.querySelector(selector);
 const tabs = [...document.querySelectorAll('[data-solution]')];
 let currentSolution = 'windows';
@@ -25,91 +28,63 @@ portfolioOpen.addEventListener('click', openPortfolio);
 $('#portfolio-close').addEventListener('click', closePortfolio);
 const solutionPanel = $('#solution-panel');
 const profileSpecs = $('#profile-specs');
-const profilePanels = [...document.querySelectorAll('.profile-content')];
-
+const profileLibrary = $('#profile-library');
+const profileDetail = $('#profile-detail');
+const solutionOverview = $('#solution-overview');
+function profileFallback(key) {
+  const custom = {
+    f50: '<p class="profile-product-intro">Alumark F50 — стоечно-ригельная алюминиевая система для фасадного остекления. Схема профиля, заполнение и расчётные параметры зависят от проектной конфигурации; точные значения уточняются по технической документации.</p><dl class="s70-spec-grid"><div class="s70-spec"><dt>Назначение</dt><dd>Фасадное остекление</dd></div><div class="s70-spec"><dt>Расчёт параметров</dt><dd>По проекту и размерам объекта</dd></div></dl><a class="manufacturer-source" href="https://alumark.ru/protokoly-ispytanij" target="_blank" rel="noopener">Документы и испытания ALUMARK</a>',
+    garden: '<p class="profile-product-intro">Готовую профильную систему для зимнего сада подбирают после уточнения размеров, архитектуры, ветровых и тепловых требований. Сейчас карточка служит заглушкой; конкретная система ещё не выбрана.</p><dl class="s70-spec-grid"><div class="s70-spec"><dt>Система</dt><dd>Уточняется после обследования объекта</dd></div><div class="s70-spec"><dt>Параметры</dt><dd>Будут добавлены после выбора системы</dd></div></dl>',
+    wood: '<p class="profile-product-intro">Раздел готовится. В качестве вариантов древесины рассматриваются сосна, лиственница и дуб. Профиль, производитель, сечение и параметры ещё не выбраны — карточка не является предложением конкретной модели.</p><dl class="s70-spec-grid"><div class="s70-spec"><dt>Материал</dt><dd>Сосна · лиственница · дуб</dd></div><div class="s70-spec"><dt>Профиль и производитель</dt><dd>Уточняются</dd></div><div class="s70-spec"><dt>Технические характеристики</dt><dd>Будут добавлены после подбора системы</dd></div></dl>'
+  };
+  const article=document.createElement('article'); article.className='profile-content profile-fallback';
+  const image=document.createElement('img'); image.src=profileImage[key]; image.alt=key==='wood' ? 'Сечение деревянного оконного профиля со стеклопакетом' : 'Фото категории продукции'; image.loading='lazy'; image.className='fallback-product-image';
+  const copy=document.createElement('div'); copy.innerHTML=custom[key]; article.append(image,copy); return article;
+}
 function selectProfile(key) {
   profileSpecs.querySelectorAll('[data-profile]').forEach(button => {
-    const expanded = button.dataset.profile === key;
-    button.classList.toggle('selected', expanded);
-    button.setAttribute('aria-expanded', String(expanded));
+    const selected=button.dataset.profile===key;
+    button.classList.toggle('selected',selected); button.setAttribute('aria-expanded',String(selected));
   });
-  profilePanels.forEach(panel => {
-    panel.hidden = panel.id !== `profile-${key}-content`;
-  });
-}
-
-function selectSolution(key) {
-  if (!Object.hasOwn(solutions, key)) return;
-  currentSolution = key;
-  const data = solutions[key];
-  tabs.forEach(tab => {
-    const selected = tab.dataset.solution === key;
-    tab.classList.toggle('selected', selected);
-    tab.setAttribute('aria-expanded', String(selected));
-  });
-  solutionPanel.hidden = false;
-  solutionPanel.setAttribute('aria-labelledby', `tab-${key}`);
-  $('#solution-image').src = data.image;
-  $('#solution-image').alt = data.alt;
-  $('#open-image').setAttribute('aria-label', `Рассмотреть: ${data.name.toLowerCase()}`);
-  $('#solution-badge').textContent = data.badge;
-  $('#solution-title').textContent = data.title;
-  $('#solution-description').textContent = data.description;
-  if (key === 'windows' || key === 'panorama') {
-    const profileKeys = key === 'windows' ? ['s70', 's50', 'veka-euroline', 'veka-softline', 'veka-softline82'] : ['krls64'];
-    profileSpecs.className = 'profile-specs profile-switch';
-    profileSpecs.setAttribute('role', 'group');
-    profileSpecs.setAttribute('aria-label', key === 'windows' ? 'Профиль алюминиевых окон и дверей' : 'Системы раздвижных панорамных дверей');
-    profileSpecs.replaceChildren(...data.profiles.map(([name, detail], index) => {
-      const profileKey = profileKeys[index];
-      const button = document.createElement('button');
-      button.type = 'button'; button.className = 'profile-option'; button.id = `profile-${profileKey}-tab`;
-      button.setAttribute('aria-controls', `profile-${profileKey}-content`);
-      button.dataset.profile = profileKey;
-      const title = document.createElement('strong'); title.textContent = name;
-      const info = document.createElement('span'); info.textContent = detail;
-      button.append(title, info); return button;
-    }));
-  } else {
-    profileSpecs.className = 'profile-specs';
-    profileSpecs.removeAttribute('role'); profileSpecs.removeAttribute('aria-label');
-    profileSpecs.replaceChildren(...data.profiles.map(([name, detail]) => {
-      const card = document.createElement('div');
-      const title = document.createElement('strong'); title.textContent = name;
-      const info = document.createElement('span'); info.textContent = detail;
-      card.append(title, info); return card;
-    }));
+  if (!key) { profileDetail.innerHTML='<p class="profile-prompt">Выберите профильную систему: здесь сразу появятся схема, фотография и параметры.</p>'; solutionOverview.hidden=false; $('#open-image').hidden=false; return; }
+  const content=profileLibrary.querySelector(`#profile-${key}-content`);
+  const panel=content ? content.cloneNode(true) : profileFallback(key);
+  panel.hidden=false; panel.setAttribute('aria-labelledby',`profile-${key}-tab`);
+  if (['veka-euroline','veka-softline','veka-softline82'].includes(key)) {
+    const intro=panel.querySelector('.profile-product-intro'), specs=panel.querySelector('.s70-spec-grid');
+    const figure=document.createElement('figure'); figure.className='s70-illustration';
+    const image=document.createElement('img'); image.src=profileImage[key]; image.alt=`Схематичное сечение профиля ${key.replace('veka-','VEKA ')}`; image.loading='lazy';
+    const caption=document.createElement('figcaption'); caption.textContent='Изображение профиля с официального сайта VEKA'; figure.append(image,caption);
+    const overview=document.createElement('div'); overview.className='s70-overview'; const description=document.createElement('div'); description.className='s70-description';
+    if(intro) description.append(intro); if(specs) description.append(specs); overview.append(figure,description);
+    panel.insertBefore(overview,panel.firstChild);
   }
-  selectProfile(null);
-  $('#solution-tags').replaceChildren(...data.tags.map(label => {
-    const span = document.createElement('span'); span.textContent = label; return span;
-  }));
+  profileDetail.replaceChildren(panel); solutionOverview.hidden=false; $('#open-image').hidden=true;
+  if (matchMedia('(max-width: 700px)').matches) profileDetail.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'nearest'});
 }
-profileSpecs.addEventListener('click', event => {
-  const button = event.target.closest('[data-profile]');
-  if (!button) return;
-  selectProfile(button.getAttribute('aria-expanded') === 'true' ? null : button.dataset.profile);
-});
-
-tabs.forEach((tab, index) => {
-  tab.addEventListener('click', () => {
-    if (tab.getAttribute('aria-expanded') === 'true') {
-      tab.setAttribute('aria-expanded', 'false');
-      tab.classList.remove('selected');
-      solutionPanel.hidden = true;
-      selectProfile(null);
-      return;
-    }
-    selectSolution(tab.dataset.solution);
-  });
-  tab.addEventListener('keydown', event => {
-    let next;
-    if (event.key === 'ArrowDown' || event.key === 'ArrowRight') next = (index + 1) % tabs.length;
-    if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
-    if (event.key === 'Home') next = 0;
-    if (event.key === 'End') next = tabs.length - 1;
-    if (next !== undefined) { event.preventDefault(); tabs[next].focus(); }
-  });
+function selectSolution(key) {
+  if (!Object.hasOwn(solutions,key)) return;
+  currentSolution=key; const data=solutions[key];
+  tabs.forEach(tab => { const selected=tab.dataset.solution===key; tab.classList.toggle('selected',selected); tab.setAttribute('aria-expanded',String(selected)); });
+  solutionPanel.hidden=false; solutionPanel.setAttribute('aria-labelledby',`tab-${key}`);
+  $('#solution-image').src=data.image; $('#solution-image').alt=data.alt;
+  $('#open-image').setAttribute('aria-label',`Рассмотреть: ${data.name.toLowerCase()}`);
+  $('#solution-badge').textContent=data.badge; $('#solution-title').textContent=data.title; $('#solution-description').textContent=data.description;
+  $('#profile-heading').textContent=key==='wood' ? 'Пока подбираем систему' : 'Профильные системы';
+  profileSpecs.setAttribute('aria-label',`Системы: ${data.name}`);
+  profileSpecs.replaceChildren(...data.profiles.map(([profileKey,name,detail,image])=>{
+    const button=document.createElement('button'); button.type='button'; button.className='profile-option'; button.id=`profile-${profileKey}-tab`; button.setAttribute('aria-controls',`profile-${profileKey}-content`); button.setAttribute('aria-expanded','false'); button.dataset.profile=profileKey;
+    const thumb=document.createElement('img'); thumb.src=image; thumb.alt=''; thumb.loading='lazy';
+    const copy=document.createElement('span'); copy.className='profile-copy'; const title=document.createElement('strong'); title.textContent=name; const description=document.createElement('span'); description.textContent=detail; copy.append(title,description); button.append(thumb,copy); return button;
+  }));
+  $('#solution-tags').replaceChildren(...data.tags.map(label=>{const span=document.createElement('span');span.textContent=label;return span;})); $('#solution-tags').hidden=true;
+  selectProfile(data.profiles[0]?.[0] || null);
+  $('#solution-panel').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
+}
+profileSpecs.addEventListener('click',event=>{const button=event.target.closest('[data-profile]');if(button)selectProfile(button.dataset.profile);});
+tabs.forEach((tab,index)=>{
+  tab.addEventListener('click',()=>selectSolution(tab.dataset.solution));
+  tab.addEventListener('keydown',event=>{let next;if(event.key==='ArrowDown'||event.key==='ArrowRight')next=(index+1)%tabs.length;if(event.key==='ArrowUp'||event.key==='ArrowLeft')next=(index-1+tabs.length)%tabs.length;if(event.key==='Home')next=0;if(event.key==='End')next=tabs.length-1;if(next!==undefined){event.preventDefault();tabs[next].focus();}});
 });
 $('#solution-discuss').addEventListener('click', () => {
   const topic = $('#selected-topic');
@@ -210,6 +185,6 @@ applicationForm.addEventListener('submit', event => {
     `Телефон: ${formData.get('phone')}`,
     `Что нужно остеклить: ${formData.get('project') || 'не указано'}`
   ].join('\\n');
-  const mailto = `mailto:2156889@mail.ru?subject=${encodeURIComponent('Заявка с сайта «Знатные окна»')}&body=${encodeURIComponent(body)}`;
+  const mailto = `mailto:oknaznat@yandex.ru?subject=${encodeURIComponent('Заявка с сайта «Знатные окна»')}&body=${encodeURIComponent(body)}`;
   window.location.href = mailto;
 });
