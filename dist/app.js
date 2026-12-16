@@ -136,12 +136,30 @@ function resetTimer() {
   clearInterval(timer);
   if (!userPaused && !document.hidden && !controlsFocused && !pointerOverControls) timer = setInterval(() => showSlide(slideIndex + 1), 10000);
 }
+function prepareSlide(index) {
+  const slide = slides[index];
+  if (!slide || !slide.dataset.src) return Promise.resolve();
+  if (!slide.dataset.loading) {
+    slide.dataset.loading = 'true';
+    slide.sizes = slide.dataset.sizes;
+    slide.srcset = slide.dataset.srcset;
+    slide.src = slide.dataset.src;
+  }
+  return slide.decode ? slide.decode().catch(() => {}) : Promise.resolve();
+}
+let slideRequest = 0;
 function showSlide(next) {
-  slides[slideIndex].classList.remove('active');
-  slideIndex = (next + slides.length) % slides.length;
-  slides[slideIndex].classList.add('active');
+  const target = (next + slides.length) % slides.length;
+  const request = ++slideRequest;
+  prepareSlide(target).then(() => {
+    if (request !== slideRequest) return;
+    slides[slideIndex].classList.remove('active');
+    slideIndex = target;
+    slides[slideIndex].classList.add('active');
   $('#slide-number').textContent = String(slideIndex + 1).padStart(2, '0');
   $('#slide-caption').textContent = captions[slideIndex];
+    if (!userPaused) prepareSlide((slideIndex + 1) % slides.length);
+  });
 }
 $('#slide-next').addEventListener('click', () => { showSlide(slideIndex + 1); resetTimer(); });
 $('#slide-prev').addEventListener('click', () => { showSlide(slideIndex - 1); resetTimer(); });
@@ -156,6 +174,9 @@ reducedMotion.addEventListener('change', event => {
   if (event.matches) { userPaused = true; updatePauseControl(); resetTimer(); }
 });
 updatePauseControl(); resetTimer();
+window.addEventListener('load', () => {
+  if (!userPaused) prepareSlide(1);
+}, { once: true });
 const imageDialog = $('#image-dialog');
 $('#open-image').addEventListener('click', () => {
   const data = solutions[currentSolution];
