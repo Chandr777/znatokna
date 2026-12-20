@@ -1,8 +1,33 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://xn--80aaogrpbch1b2g.xn--p1ai/</loc></url>
-  <url><loc>https://xn--80aaogrpbch1b2g.xn--p1ai/certificates/</loc></url>
-  <url><loc>https://xn--80aaogrpbch1b2g.xn--p1ai/alyuminievye-okna/</loc></url>
-  <url><loc>https://xn--80aaogrpbch1b2g.xn--p1ai/plastikovye-okna/</loc></url>
-  <url><loc>https://xn--80aaogrpbch1b2g.xn--p1ai/razdvizhnye-dveri/</loc></url>
+  <url>
+    <loc>https://xn--80aaogrpbch1b2g.xn--p1ai/</loc>
+  </url>
+  <url>
+    <loc>https://xn--80aaogrpbch1b2g.xn--p1ai/certificates/</loc>
+  </url>
+  <url>
+    <loc>https://xn--80aaogrpbch1b2g.xn--p1ai/alyuminievye-okna/</loc>
+  </url>
+  <url>
+    <loc>https://xn--80aaogrpbch1b2g.xn--p1ai/plastikovye-okna/</loc>
+  </url>
+  <url>
+    <loc>https://xn--80aaogrpbch1b2g.xn--p1ai/razdvizhnye-dveri/</loc>
+  </url>
+  <url>
+    <loc>https://xn--80aaogrpbch1b2g.xn--p1ai/alyuminievye-okna/s70/</loc>
+  </url>
+  <url>
+    <loc>https://xn--80aaogrpbch1b2g.xn--p1ai/alyuminievye-okna/s50/</loc>
+  </url>
+  <url>
+    <loc>https://xn--80aaogrpbch1b2g.xn--p1ai/plastikovye-okna/veka-euroline/</loc>
+  </url>
+  <url>
+    <loc>https://xn--80aaogrpbch1b2g.xn--p1ai/plastikovye-okna/veka-softline/</loc>
+  </url>
+  <url>
+    <loc>https://xn--80aaogrpbch1b2g.xn--p1ai/plastikovye-okna/veka-softline82/</loc>
+  </url>
 </urlset>
